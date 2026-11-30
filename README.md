@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Ayman Shaikh - Computer Science and Business Systems, AI/ML x FinTech" width="100%" />
+<img src="assets/hero-v2.svg" alt="Ayman Shaikh - Computer Science and Business Systems, AI/ML x FinTech" width="100%" />
 
 <br/>
 
