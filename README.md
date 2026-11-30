@@ -6,12 +6,12 @@
 
 ### ⚡ Quick Navigation
 
-<a href="#about"><img src="https://img.shields.io/badge/🧠_About-0d1117?style=flat-square&labelColor=0d1117&color=1fdc5a" alt="About"/></a>
-<a href="#stack"><img src="https://img.shields.io/badge/🛠️_Stack-0d1117?style=flat-square&labelColor=0d1117&color=1fdc5a" alt="Stack"/></a>
-<a href="#projects"><img src="https://img.shields.io/badge/🚀_Projects-0d1117?style=flat-square&labelColor=0d1117&color=1fdc5a" alt="Projects"/></a>
-<a href="#stats"><img src="https://img.shields.io/badge/📊_Stats-0d1117?style=flat-square&labelColor=0d1117&color=1fdc5a" alt="Stats"/></a>
-<a href="#snake"><img src="https://img.shields.io/badge/🐍_Snake-0d1117?style=flat-square&labelColor=0d1117&color=1fdc5a" alt="Snake"/></a>
-<a href="#connect"><img src="https://img.shields.io/badge/🤝_Connect-0d1117?style=flat-square&labelColor=0d1117&color=1fdc5a" alt="Connect"/></a>
+<a href="#about"><img src="https://img.shields.io/badge/🧠_About-052414?style=flat-square&labelColor=052414" alt="About"/></a>
+<a href="#stack"><img src="https://img.shields.io/badge/🛠️_Stack-052414?style=flat-square&labelColor=052414" alt="Stack"/></a>
+<a href="#projects"><img src="https://img.shields.io/badge/🚀_Projects-052414?style=flat-square&labelColor=052414" alt="Projects"/></a>
+<a href="#stats"><img src="https://img.shields.io/badge/📊_Stats-052414?style=flat-square&labelColor=052414" alt="Stats"/></a>
+<a href="#snake"><img src="https://img.shields.io/badge/🐍_Snake-052414?style=flat-square&labelColor=052414" alt="Snake"/></a>
+<a href="#connect"><img src="https://img.shields.io/badge/🤝_Connect-052414?style=flat-square&labelColor=052414" alt="Connect"/></a>
 
 <br/>
 
