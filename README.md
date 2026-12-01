@@ -178,7 +178,7 @@ status:      Open to collaborating on AI/ML and software projects
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=aymanchamp-sudo&show_icons=true&theme=dark&bg_color=031208&border_color=1fdc5a&title_color=2dff7a&icon_color=00e5c8&text_color=c9f7d8&hide_border=false" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aymanchamp-sudo&layout=compact&theme=dark&bg_color=031208&border_color=1fdc5a&title_color=2dff7a&text_color=c9f7d8" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aymanchamp-sudo&layout=compact&hide=html,css,dockerfile,shell&langs_count=8&theme=dark&bg_color=031208&border_color=1fdc5a&title_color=2dff7a&text_color=c9f7d8" alt="Most used languages (code only, HTML and CSS hidden)" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=aymanchamp-sudo&theme=dark&background=031208&border=1fdc5a&ring=2dff7a&fire=ffb020&currStreakLabel=2dff7a&sideLabels=c9f7d8&currStreakNum=ffffff&sideNums=ffffff&dates=8fb9a0" alt="GitHub streak" />
 
