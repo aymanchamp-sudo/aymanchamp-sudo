@@ -61,6 +61,7 @@ status:      Open to collaborating on AI/ML and software projects
 ![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=00e5c8)
 ![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=00e5c8)
 ![SciPy](https://img.shields.io/badge/SciPy-0d1117?style=for-the-badge&logo=scipy&logoColor=00e5c8)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0d1117?style=for-the-badge&logoColor=00e5c8)
 
 **Web, Mobile & Backend**
 
@@ -71,6 +72,7 @@ status:      Open to collaborating on AI/ML and software projects
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=7dff2d)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0d1117?style=for-the-badge&logo=framer&logoColor=7dff2d)
 ![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=7dff2d)
+![Express](https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=7dff2d)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=7dff2d)
 ![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=7dff2d)
 ![Capacitor](https://img.shields.io/badge/Capacitor-0d1117?style=for-the-badge&logo=capacitor&logoColor=7dff2d)
@@ -78,6 +80,7 @@ status:      Open to collaborating on AI/ML and software projects
 **Databases, DevOps & Tools**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=ffb020)
+![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=ffb020)
 ![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=ffb020)
 ![SQLite](https://img.shields.io/badge/SQLite-0d1117?style=for-the-badge&logo=sqlite&logoColor=ffb020)
 ![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=ffb020)
@@ -138,6 +141,22 @@ status:      Open to collaborating on AI/ML and software projects
       <p>Productivity app that removes decision paralysis by suggesting a single meaningful task from your goals, available time and energy.</p>
       <code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>Node.js</code><br/>
       <a href="https://github.com/aymanchamp-sudo/NextStep_app">🔗 Repository</a> · <a href="https://goal-navigator--aymanchamp.replit.app">🌐 Live demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏹 ARJUN</h3>
+      <sub><b>Privacy-first campus safety system</b> · team project with Rohan Surana</sub>
+      <p>Campus safety without recording everyone. Pose estimation turns people into skeletons and discards the pixels; eleven geometry-based rules (falls, the silent Signal for Help, restricted zones and more) trigger a 15-second clip and an anonymous alert. The fall rule is benchmarked on the UR Fall Detection dataset.</p>
+      <code>Python</code> <code>FastAPI</code> <code>YOLOv8-pose</code> <code>MediaPipe</code> <code>OpenCV</code> <code>scikit-learn</code> <code>XGBoost</code> <code>SQLite</code><br/>
+      <a href="https://github.com/Rohan0720surana/Arjun">🔗 Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>♻️ FoodLoop</h3>
+      <sub><b>Surplus food matched to shelters</b> · Full Stack Lab project with Rohan Surana</sub>
+      <p>Kitchens post leftover food; FoodLoop scores verified shelters on five factors and offers it to one at a time, with a 10-minute reply window and re-scoring after every pass. Includes handover codes, admin verification, two-way ratings, an impact dashboard and a live map.</p>
+      <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Mongoose</code> <code>JWT</code> <code>Leaflet</code> <code>JavaScript</code><br/>
+      <a href="https://github.com/Rohan0720surana/FSDL-FoodLoop">🔗 Repository</a>
     </td>
   </tr>
 </table>
